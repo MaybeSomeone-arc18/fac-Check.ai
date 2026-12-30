@@ -82,6 +82,7 @@ export default function Dashboard() {
           <div className="mb-6 px-2 md:px-0">
             <h1 className="text-2xl font-bold tracking-tight text-on-surface">Fleet Intelligence</h1>
             <p className="text-sm text-on-surface-variant mt-1">Real-time aggregated predictive models</p>
+            <p className="text-xs text-on-surface-variant mt-2">Demo data: the fleet, telemetry and alerts on this page are simulated, not read from a real plant.</p>
           </div>
           
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 px-2 md:px-0">
