@@ -8,7 +8,8 @@ const csvLoader = require('./services/csvLoader');
 const aiService = require('./services/aiService');
 
 const PORT = process.env.PORT || 3001;
-const CSV_PATH = path.join(__dirname, '../../predictive_maintenance_dataset.csv');
+const DEFAULT_CSV_PATH = path.join(__dirname, '../../predictive_maintenance_dataset.csv');
+const CSV_PATH = process.env.CSV_PATH ? path.resolve(process.env.CSV_PATH) : DEFAULT_CSV_PATH;
 const MONGO_URI = process.env.MONGO_URI;
 
 if (!MONGO_URI) {
