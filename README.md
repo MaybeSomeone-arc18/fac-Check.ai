@@ -196,7 +196,8 @@ Create `.env` files in both backend and frontend directories:
 | Variable | Description | Example |
 |:---|:---|:---|
 | `PORT` | The port for the Express server | `3001` |
-| `CSV_PATH` | Path to telemetry dataset | `./predictive_maintenance_dataset.csv` |
+| `MONGO_URI` | MongoDB connection string. The server exits at startup if it is missing | `mongodb+srv://user:pass@cluster/db` |
+| `CSV_PATH` | Path to the telemetry dataset, resolved from `backend/` | `../predictive_maintenance_dataset.csv` |
 
 **Frontend (`frontend/.env.local`):**
 | Variable | Description | Example |
